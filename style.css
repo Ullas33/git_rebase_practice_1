@@ -1,28 +1,53 @@
-/* Default Light Mode */
+/* Default Styling */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f2f2f2;
     color: black;
-    transition: background 0.3s, color 0.3s;
+    transition: 0.3s;
 }
 
+/* Main Container */
 .container {
     text-align: center;
     margin-top: 100px;
+    padding: 30px;
 }
 
+/* Heading */
+h1 {
+    color: #FF0000;
+    color: #333;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
 button {
     padding: 12px 20px;
     margin: 10px;
     cursor: pointer;
     border: none;
-    border-radius: 5px;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
 }
 
 /* Heading */
 h1 {
     color: #0000FF;
+/* Button Hover */
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Counter */
+#count {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 30px;
 }
 
 /* Dark Mode */
@@ -36,6 +61,6 @@ body.dark h1 {
 }
 
 body.dark button {
-    background: #444;
+    background: #555;
     color: white;
 }
