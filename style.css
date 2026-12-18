@@ -1,0 +1,41 @@
+/* Default Light Mode */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: black;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Heading */
+h1 {
+    color: #333;
+}
+
+/* Dark Mode */
+body.dark {
+    background: #222 !important;
+    color: white;
+}
+
+body.dark h1 {
+    color: white;
+}
+
+body.dark button {
+    background: #444;
+    color: white;
+}
